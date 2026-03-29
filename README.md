@@ -1,4 +1,4 @@
-MultiCraft Open Source
+AngelPhoenixBG MultiCraft Open Source
 ======================
 
 ![Build Status](https://github.com/MultiCraft/MultiCraft2/workflows/build/badge.svg)
